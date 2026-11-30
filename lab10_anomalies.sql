@@ -1,4 +1,5 @@
--- NULL is the empty value, a cell with nothing in it
-INSERT INTO bakery_flat (entry_id, department, supplier_name, terms_days,
-                         order_date, ingredient_name, qty, unit_cost, line_total) VALUES
-    (5, 'office', 'Astoria Butter Co', 20, NULL, NULL, NULL, NULL, NULL);
+-- delete removes the rows the WHERE condition matches
+DELETE FROM bakery_flat WHERE supplier_name = 'Queens Flour Co';
+
+-- what remains
+SELECT entry_id, supplier_name, terms_days FROM bakery_flat;
